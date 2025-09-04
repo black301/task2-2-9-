@@ -1,0 +1,5 @@
+- name: setup nginx template
+  hosts: all
+  become: yes
+  roles:
+    - webserverTemblate
